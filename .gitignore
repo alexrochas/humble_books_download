@@ -1,0 +1,8 @@
+# Humble downloader artifacts
+downloads/
+*.json
+*.jsonl
+
+# Shell histories (local safety)
+.zsh_history
+.bash_history
