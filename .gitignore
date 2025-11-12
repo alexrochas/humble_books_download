@@ -6,3 +6,6 @@ downloads/
 # Shell histories (local safety)
 .zsh_history
 .bash_history
+
+# Ignore any folder to prevent commiting downloaded content
+/**/*
